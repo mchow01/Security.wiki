@@ -20,4 +20,7 @@ tl;dr: social engineering, malware
 * [Israel's electric authority hit by "severe" hack attack (ArsTechnica)](http://arstechnica.com/security/2016/01/israels-electric-grid-hit-by-severe-hack-attack/)
 * [We’re Crying Wolf Over Nonexistent Infrastructure Hackers (Motherboard)](https://motherboard.vice.com/read/were-crying-wolf-over-nonexistent-infrastructure-hackers)
 
+##On Zero Days
+* [NSA's Hacker-in-Chief: We Don't Need Zero-Days To Get Inside Your Network (Motherboard)](https://motherboard.vice.com/read/nsas-hacker-in-chief-we-dont-need-zero-days-to-get-inside-your-network-rob-boyce)
+
 ##On Terrorist Recruiting on Social Media
