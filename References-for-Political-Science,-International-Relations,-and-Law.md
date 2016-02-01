@@ -10,13 +10,14 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [Top five U.S. defense contractors bungle commercial cybersecurity market opportunity (CSO Online)](http://www.csoonline.com/article/3027383/security/top-five-u-s-defense-contractors-bungle-commercial-cybersecurity-market-opportunity.html)
 
 ##On the Ukraine Power Plant Incident
-tl;dr: Denial of Service, malware
+tl;dr: denial of service, malware
 * [First known hacker-caused power outage signals troubling escalation (ArsTechnica)](http://arstechnica.com/security/2016/01/first-known-hacker-caused-power-outage-signals-troubling-escalation/)
 * [Everything We Know About Ukraine’s Power Plant Hack (Wired)](http://www.wired.com/2016/01/everything-we-know-about-ukraines-power-plant-hack/)
 * [The Malware That Led to the Ukrainian Blackout (Motherboard)](https://motherboard.vice.com/read/the-malware-that-led-to-the-ukrainian-blackout)
 
 ##On the Israel Electricity Authority Incident
-tl;dr: Social Engineering, malware
+tl;dr: social engineering, malware
 * [Israel's electric authority hit by "severe" hack attack (ArsTechnica)](http://arstechnica.com/security/2016/01/israels-electric-grid-hit-by-severe-hack-attack/)
 * [We’re Crying Wolf Over Nonexistent Infrastructure Hackers (Motherboard)](https://motherboard.vice.com/read/were-crying-wolf-over-nonexistent-infrastructure-hackers)
+
 ##On Terrorist Recruiting on Social Media
