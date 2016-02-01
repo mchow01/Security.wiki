@@ -10,5 +10,6 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [Top five U.S. defense contractors bungle commercial cybersecurity market opportunity (CSO Online)](http://www.csoonline.com/article/3027383/security/top-five-u-s-defense-contractors-bungle-commercial-cybersecurity-market-opportunity.html)
 
 ##On the Ukraine Power Plant Incident
-
+tl;dr: Denial of Service, malware
+* [Everything We Know About Ukraine’s Power Plant Hack (Wired)](http://www.wired.com/2016/01/everything-we-know-about-ukraines-power-plant-hack/)
 ##On Terrorist Recruiting on Social Media
