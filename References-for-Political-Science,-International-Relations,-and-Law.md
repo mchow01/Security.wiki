@@ -13,9 +13,10 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 tl;dr: Denial of Service, malware
 * [First known hacker-caused power outage signals troubling escalation (ArsTechnica)](http://arstechnica.com/security/2016/01/first-known-hacker-caused-power-outage-signals-troubling-escalation/)
 * [Everything We Know About Ukraine’s Power Plant Hack (Wired)](http://www.wired.com/2016/01/everything-we-know-about-ukraines-power-plant-hack/)
+* [The Malware That Led to the Ukrainian Blackout (Motherboard)](https://motherboard.vice.com/read/the-malware-that-led-to-the-ukrainian-blackout)
 
 ##On the Israel Electricity Authority Incident
-tl;dr: Malware
+tl;dr: Social Engineering, malware
 * [Israel's electric authority hit by "severe" hack attack (ArsTechnica)](http://arstechnica.com/security/2016/01/israels-electric-grid-hit-by-severe-hack-attack/)
-
+* [We’re Crying Wolf Over Nonexistent Infrastructure Hackers (Motherboard)](https://motherboard.vice.com/read/were-crying-wolf-over-nonexistent-infrastructure-hackers)
 ##On Terrorist Recruiting on Social Media
