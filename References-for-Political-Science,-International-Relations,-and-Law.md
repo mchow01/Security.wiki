@@ -2,8 +2,6 @@
 tl;dr: malware, social engineering
 * [FBI, DHS Share Lessons Learned from OPM Hack (OpenDNS)](https://blog.opendns.com/2016/01/26/fbi-dhs-share-opm-security-lessons-learned/)
 
-##On Stuxnet
-
 ##On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [US Homeland Security’s $6B Firewall Has More Than a Few Frightening Blind Spots (Defense One)](http://www.defenseone.com/technology/2016/01/us-homeland-securitys-6b-firewall-has-more-few-frightening-blind-spots/125528/)
@@ -11,6 +9,11 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 
 ##On the Ukraine Power Plant Incident
 tl;dr: Denial of Service, malware
+* [First known hacker-caused power outage signals troubling escalation (ArsTechnica)](http://arstechnica.com/security/2016/01/first-known-hacker-caused-power-outage-signals-troubling-escalation/)
 * [Everything We Know About Ukraine’s Power Plant Hack (Wired)](http://www.wired.com/2016/01/everything-we-know-about-ukraines-power-plant-hack/)
+
+##On the Israel Electricity Authority Incident
+tl;dr: Malware
+* [Israel's electric authority hit by "severe" hack attack (ArsTechnica)](http://arstechnica.com/security/2016/01/israels-electric-grid-hit-by-severe-hack-attack/)
 
 ##On Terrorist Recruiting on Social Media
