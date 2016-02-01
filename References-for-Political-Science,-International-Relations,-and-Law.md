@@ -22,5 +22,3 @@ tl;dr: social engineering, malware
 
 ##On Zero Days
 * [NSA's Hacker-in-Chief: We Don't Need Zero-Days To Get Inside Your Network (Motherboard)](https://motherboard.vice.com/read/nsas-hacker-in-chief-we-dont-need-zero-days-to-get-inside-your-network-rob-boyce)
-
-##On Terrorist Recruiting on Social Media
