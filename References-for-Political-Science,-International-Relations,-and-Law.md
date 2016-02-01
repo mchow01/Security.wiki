@@ -1,5 +1,6 @@
 ##On the Office of Personnel Management (OPM) Incident
 tl;dr: malware, social engineering
+* ["EPIC" fail—how OPM hackers tapped the mother lode of espionage data (ArsTechnica)](http://arstechnica.com/security/2015/06/epic-fail-how-opm-hackers-tapped-the-mother-lode-of-espionage-data/)
 * [FBI, DHS Share Lessons Learned from OPM Hack (OpenDNS)](https://blog.opendns.com/2016/01/26/fbi-dhs-share-opm-security-lessons-learned/)
 
 ##On the Security of U.S. Government Systems
