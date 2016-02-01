@@ -2,6 +2,7 @@
 tl;dr: malware, social engineering
 * ["EPIC" fail—how OPM hackers tapped the mother lode of espionage data (ArsTechnica)](http://arstechnica.com/security/2015/06/epic-fail-how-opm-hackers-tapped-the-mother-lode-of-espionage-data/)
 * [FBI, DHS Share Lessons Learned from OPM Hack (OpenDNS)](https://blog.opendns.com/2016/01/26/fbi-dhs-share-opm-security-lessons-learned/)
+* [After OPM Hack, Security-Clearance Requests Will Run Through the Pentagon (Defense One)](http://www.defenseone.com/management/2016/01/after-opm-hack-security-clearance-requests-will-run-through-pentagon/125354/)
 
 ##On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
