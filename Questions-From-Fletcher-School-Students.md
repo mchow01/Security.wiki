@@ -75,6 +75,6 @@ A: Read this very thorough response from Adrian Lamo: https://www.quora.com/What
 
 ####Q: How does encryption work at the most basic level, and how is it possible for a company to safely and successfully provide encryption software that works when they are making it readily available to a number of people who can figure out ways to break it?
 
-A: Start by going back to the days of Julius Caesar and learn about the Caesar Cipher (also mentioned in Dan Brown's "DaVinci Code") http://practicalcryptography.com/ciphers/caesar-cipher/
+A: Start by going back to the days of Julius Caesar and learn about the Caesar Cipher (also mentioned in Dan Brown's "The Da Vinci Code"): http://practicalcryptography.com/ciphers/caesar-cipher/
 
 ####Q: How does a person, company, or government successfully make sure that their systems and devices have non-exploitable holes that can be exploited by a hacker? Is a successful hacker able to create holes in a system or only exploit ones that are mistakes in the software or hardware (not sure which is the one that’s most relevant in a cyber attack)?
