@@ -4,7 +4,7 @@ A: Before doing anything else, political leaders need to understand basic tech.
 
 #####Q: Is it possible to hack a submarine?
 
-A: The keyword is *possibly*.  The idea is: if it is possible to hack airplanes and it has been demonstrated cars can be hacked, then it is possible to hack a submarine.  The greater the dependence on connectivity and the growing complexity of software, the greater the possibility.
+A: The keyword is *possibly*.  The idea is: if it is possible to hack airplanes and it has been demonstrated cars can be hacked, then it is possible to hack a submarine.  The greater the dependence on connectivity and the growing complexity of software, the greater the possibilities.
 
 More on Charlie Miller and Chris Valasek's work on car hacking:
 * http://www.wired.com/2015/07/hackers-remotely-kill-jeep-highway/
