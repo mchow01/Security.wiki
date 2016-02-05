@@ -1,24 +1,44 @@
 _Q: What are the technical obstacles to improved internet governance as envisioned by political leaders around the world?_
 
+A: Before doing anything else, political leaders need to understand basic tech.
+
 _Q: Is it possible to hack a submarine?_
 
-_Q: Can data really be deleted for good from the internet if the "right to forget" is invoked?_
+A: The keyword is _possibly_.  It is possible to hack submarines and it has been demonstrated cars can be hacked.  The greater the dependence on connectivity and the growing complexity of software, the greater the possibility.
 
-_Q: For a program like Stuxnet what allows it to infect many computers but only affect its intended Iranian targets despite being found in other countries?_
+More on Charlie Miller and Chris Valasek's work on car hacking:
+* http://www.wired.com/2015/07/hackers-remotely-kill-jeep-highway/
+* Their paper: "Remote Exploitation of an Unaltered Passenger Vehicle" http://illmatics.com/Remote%20Car%20Hacking.pdf
+
+_Q: Can data really be deleted for good from the internet if the "right to forget" is invoked?_
+A: No. Once content is out there on the internet and it spreads, it is generally impossible for all the vestiges to be deleted.  Say if people saved content on disk (e.g., personal hard drive), then it gets deleted: what prevents someone from deciding to post it back on the Internet at a later time?  How can that be prevented from happening? (read: good luck with that)
+
+_Q: For a program like Stuxnet, what allows it to infect many computers but only affect its intended Iranian targets despite being found in other countries?_
+A: A group must have done major reconnaissance and research on the target (in this case, Iran) to create a piece of malicious software to only affect Iranian targets.
 
 _Q: In instances of encryption what protects users from hackers trying to access the necessary decryption code? Is that provided as an interstitial step in-between end users typically?_
+A: Nothing.  If an attacker can get decryption key from a user or install a man-in-the-middle certificate, say via social engineering, then game over.  Very related recent case: Facebook Chief Security Officer Alex Stamos reported "@comcast wants you to install a .mobileprofile to use their access points" https://twitter.com/alexstamos/status/688424346088378368.  More: http://www.macworld.com/article/3020161/security/dont-give-open-hotspots-a-security-pass.html
 
 _Q: When something is "end-to-end" encrypted does that mean each of the three layers (applications, IP/Packet Switching Layers, physical infrastructure) has their own encrypting technology, that something is encrypted at the first layer and stays encrypted until it reaches its destination, or something entirely different that I'm missing?_
+A: End-to-end encrypted means data that you are sending from your computer is encrypted on your computer BEFORE it is transmitted, not encrypted while data is in transmission.  More: http://searchsecurity.techtarget.com/definition/end-to-end-encryption-E2EE
 
 _Q: Do I (my devices) have a rotating set of IP addresses that apply to me or is it always randomly assigned whenever I log on?_
+A: Depends.  Many ISP and institutions use rotating set of IP addresses, also known as DHCP (Dynamic Host Configuration Protocol).  More: https://kb.iu.edu/d/adov
 
 _Q: When routers are creating point-to-point connections, what does that exactly mean?_
 
 _Q: If somebody disabled a "top-tier ISP" would it stop traffic associated with that network, slow down internet activity as routers found ways round that major ISP, slow down the entire internet? Something different?_
 
 _Q: How is a data link layer (responsible for "hops"?) different from the network layer within the TCP/IP?_
+* Network layer (IP) => provides basic information such as source and destination address but does not guarantee delivery of information
+* Transport layer (TCP) => provides guarantee delivery of information --or not.
+
+There is a good analogy of the postal network and TCP/IP: http://bpastudio.csudh.edu/fac/lpress/471/hout/netech/postofficelayers.htm
+
+Another lay description: https://www.quora.com/Can-you-explain-OSI-layers-and-TCP-IP-in-laymans-terms
 
 _Q: Is each layer of the Internet hypothetically subject to an attack?_
+A: Yes.  See "Attack Possibilities by OSI Layer" from US-CERT https://www.us-cert.gov/sites/default/files/publications/DDoS%20Quick%20Guide.pdf
 
 _Q: Are BGP advertisements just code to other routers suggesting traffic get directed towards them?_
 
