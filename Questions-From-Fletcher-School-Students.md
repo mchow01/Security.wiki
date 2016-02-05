@@ -46,7 +46,7 @@ Another lay description: https://www.quora.com/Can-you-explain-OSI-layers-and-TC
 
 #####Q: Is each layer of the Internet hypothetically subject to an attack?
 
-A: Yes.  See "Attack Possibilities by OSI Layer" from US-CERT https://www.us-cert.gov/sites/default/files/publications/DDoS%20Quick%20Guide.pdf
+A: Yes.  See "Attack Possibilities by OSI Layer" from US-CERT: https://www.us-cert.gov/sites/default/files/publications/DDoS%20Quick%20Guide.pdf
 
 #####Q: Are BGP advertisements just code to other routers suggesting traffic get directed towards them?
 
