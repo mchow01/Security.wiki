@@ -77,4 +77,10 @@ A: Read this very thorough response from Adrian Lamo: https://www.quora.com/What
 
 A: Start by going back to the days of Julius Caesar and learn about the Caesar Cipher (also mentioned in Dan Brown's "The Da Vinci Code"): http://practicalcryptography.com/ciphers/caesar-cipher/
 
-####Q: How does a person, company, or government successfully make sure that their systems and devices have non-exploitable holes that can be exploited by a hacker? Is a successful hacker able to create holes in a system or only exploit ones that are mistakes in the software or hardware (not sure which is the one that’s most relevant in a cyber attack)?
+####Q: How does a person, company, or government successfully make sure that their systems and devices have non-exploitable holes that can be exploited by a hacker?
+
+A: Patch systems and software ASAP when they (the patches or software updates) are available.
+
+####Q: Is a successful hacker able to create holes in a system or only exploit ones that are mistakes in the software or hardware (not sure which is the one that’s most relevant in a cyber attack)?
+
+A: Both
