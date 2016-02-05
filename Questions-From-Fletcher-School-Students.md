@@ -44,6 +44,7 @@ A: Yes.  See "Attack Possibilities by OSI Layer" from US-CERT https://www.us-cer
 
 ####Q: Are there any classes you would recommend us taking in the department of Computer Science as aspiring Cybersecurity professionals?
 "Introduction to Computer Science" to get the basics.  There are two great guides on building a successful information security career:
+
 1. "How to Build a Successful Information Security Career" by Daniel Miessler https://danielmiessler.com/blog/build-successful-infosec-career/
 2. "Starting an InfoSec Career" by Lesley Carhart http://tisiphone.net/2015/10/12/starting-an-infosec-career-the-megamix-chapters-1-3/
 
