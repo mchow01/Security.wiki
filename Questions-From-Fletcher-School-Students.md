@@ -43,8 +43,12 @@ A: Yes.  See "Attack Possibilities by OSI Layer" from US-CERT https://www.us-cer
 ####Q: Are BGP advertisements just code to other routers suggesting traffic get directed towards them?
 
 ####Q: Are there any classes you would recommend us taking in the department of Computer Science as aspiring Cybersecurity professionals?
+"Introduction to Computer Science" to get the basics.  There are two great guides on building a successful information security career:
+1. "How to Build a Successful Information Security Career" by Daniel Miessler https://danielmiessler.com/blog/build-successful-infosec-career/
+2. "Starting an InfoSec Career" by Lesley Carhart http://tisiphone.net/2015/10/12/starting-an-infosec-career-the-megamix-chapters-1-3/
 
 ####Q: How can we as individuals engage in promoting a more secure cyberspace?
+A: Stay informed, keep learning, be good citizens --talk to those who are curious.
 
 ####Q: I understand that it is difficult to tell who is attributable.  Yet, the US actually charged five Chinese guys in Unit 61398 of the Third Department of the Chinese People’s Liberation Army (PLA) on 19 May 2014.  So, I would like to know whether attributing people, not only IP address, could be possible or not on the basis of Internet technology. Or, does it need other resources from intelligence aspects, such as HUMINT?
 
