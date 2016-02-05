@@ -53,10 +53,17 @@ A: Stay informed, keep learning, be good citizens --talk to those who are curiou
 
 ####Q: I understand that it is difficult to tell who is attributable.  Yet, the US actually charged five Chinese guys in Unit 61398 of the Third Department of the Chinese People’s Liberation Army (PLA) on 19 May 2014.  So, I would like to know whether attributing people, not only IP address, could be possible or not on the basis of Internet technology. Or, does it need other resources from intelligence aspects, such as HUMINT?
 
+A: Here's the idea: attackers and gangs have certain "fingerprints."  They have certain trademarks and/or leave behind breadcrumbs (e.g., tattoos).
+
 ####Q: There is a lot of discussion today about vuln exploits, APTs, DDoS, SCADA sabotage, but underreported is the role of insiders and supportive hacktivists in subverting an organization’s cyber integrity.  I spent a lot of time pre-Fletcher on the insider threat and hacktivist side, and am interested in a technical expert's view on it’s importance.
+
+A: Hacktivists are very questionable: depending on who you ask, they can be good and/or bad.  Some people even associate them as script kiddies.  More: http://www.security-faqs.com/what-are-the-main-differences-between-hackers-and-crackers.html
 
 ####Q: The relationship between the "normal" web and dark web, and the implications for individuals
 
+A: Read this very thorough response from Adrian Lamo https://www.quora.com/What-is-the-deep-web-and-how-do-you-access-it
+
 ####Q: How does encryption work at the most basic level, and how is it possible for a company to safely and successfully provide encryption software that works when they are making it readily available to a number of people who can figure out ways to break it?
 
+A:
 ####Q: How does a person, company, or government successfully make sure that their systems and devices have non-exploitable holes that can be exploited by a hacker? Is a successful hacker able to create holes in a system or only exploit ones that are mistakes in the software or hardware (not sure which is the one that’s most relevant in a cyber attack)?
