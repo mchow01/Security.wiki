@@ -25,3 +25,6 @@ tl;dr: social engineering, malware
 
 ##On China
 * [Why China hacks the world (Christian Science Monitor)](http://www.csmonitor.com/World/Asia-Pacific/2016/0131/Why-China-hacks-the-world)
+
+##On Stuxnet
+* [Stuxnet Malware Analysis Paper (CodeProject) --a technical analysis](http://www.codeproject.com/Articles/246545/Stuxnet-Malware-Analysis-Paper)
