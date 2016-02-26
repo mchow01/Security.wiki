@@ -8,7 +8,7 @@ tl;dr: malware, social engineering
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [US Homeland Security’s $6B Firewall Has More Than a Few Frightening Blind Spots (Defense One)](http://www.defenseone.com/technology/2016/01/us-homeland-securitys-6b-firewall-has-more-few-frightening-blind-spots/125528/)
 * [Top five U.S. defense contractors bungle commercial cybersecurity market opportunity (CSO Online)](http://www.csoonline.com/article/3027383/security/top-five-u-s-defense-contractors-bungle-commercial-cybersecurity-market-opportunity.html)
-* [Navy Wants to Unplug From Some Networks to Stay Ahead of Cyberattacks](http://www.military.com/daily-news/2016/02/19/navy-wants-to-unplug-from-some-networks-stay-ahead-cyberattacks.html)
+* [Navy Wants to Unplug From Some Networks to Stay Ahead of Cyberattacks (Military.com)](http://www.military.com/daily-news/2016/02/19/navy-wants-to-unplug-from-some-networks-stay-ahead-cyberattacks.html)
 * [U.S. Power Producers Seeking to Stem Grid Cybersecurity Threats (Bloomberg)](http://www.bloomberg.com/news/articles/2016-02-25/u-s-power-producers-seeking-to-stem-grid-cybersecurity-threats)
 
 ##On the Ukraine Power Plant Incident
