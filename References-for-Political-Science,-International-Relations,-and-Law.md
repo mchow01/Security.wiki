@@ -28,3 +28,6 @@ tl;dr: social engineering, malware
 
 ##On Stuxnet
 * [Stuxnet Malware Analysis Paper (CodeProject) --a technical analysis](http://www.codeproject.com/Articles/246545/Stuxnet-Malware-Analysis-Paper)
+
+##On US Infrastructure
+* [U.S. Power Producers Seeking to Stem Grid Cybersecurity Threats (Bloomberg)](http://www.bloomberg.com/news/articles/2016-02-25/u-s-power-producers-seeking-to-stem-grid-cybersecurity-threats)
