@@ -8,12 +8,15 @@ tl;dr: malware, social engineering
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [US Homeland Security’s $6B Firewall Has More Than a Few Frightening Blind Spots (Defense One)](http://www.defenseone.com/technology/2016/01/us-homeland-securitys-6b-firewall-has-more-few-frightening-blind-spots/125528/)
 * [Top five U.S. defense contractors bungle commercial cybersecurity market opportunity (CSO Online)](http://www.csoonline.com/article/3027383/security/top-five-u-s-defense-contractors-bungle-commercial-cybersecurity-market-opportunity.html)
+* [Navy Wants to Unplug From Some Networks to Stay Ahead of Cyberattacks](http://www.military.com/daily-news/2016/02/19/navy-wants-to-unplug-from-some-networks-stay-ahead-cyberattacks.html)
+* [U.S. Power Producers Seeking to Stem Grid Cybersecurity Threats (Bloomberg)](http://www.bloomberg.com/news/articles/2016-02-25/u-s-power-producers-seeking-to-stem-grid-cybersecurity-threats)
 
 ##On the Ukraine Power Plant Incident
 tl;dr: denial of service, malware
 * [First known hacker-caused power outage signals troubling escalation (ArsTechnica)](http://arstechnica.com/security/2016/01/first-known-hacker-caused-power-outage-signals-troubling-escalation/)
 * [Everything We Know About Ukraine’s Power Plant Hack (Wired)](http://www.wired.com/2016/01/everything-we-know-about-ukraines-power-plant-hack/)
 * [The Malware That Led to the Ukrainian Blackout (Motherboard)](https://motherboard.vice.com/read/the-malware-that-led-to-the-ukrainian-blackout)
+* [DHS ICS-CERT Alert (IR-ALERT-H-16-056-01) Cyber-Attack Against Ukrainian Critical Infrastructure](https://ics-cert.us-cert.gov/alerts/IR-ALERT-H-16-056-01)
 
 ##On the Israel Electricity Authority Incident
 tl;dr: social engineering, malware
@@ -29,5 +32,5 @@ tl;dr: social engineering, malware
 ##On Stuxnet
 * [Stuxnet Malware Analysis Paper (CodeProject) --a technical analysis](http://www.codeproject.com/Articles/246545/Stuxnet-Malware-Analysis-Paper)
 
-##On US Infrastructure
-* [U.S. Power Producers Seeking to Stem Grid Cybersecurity Threats (Bloomberg)](http://www.bloomberg.com/news/articles/2016-02-25/u-s-power-producers-seeking-to-stem-grid-cybersecurity-threats)
+##On Mobile Encryption
+* [Android phones are easier for police to crack than iPhones](http://money.cnn.com/2016/02/25/technology/android-apple-police-encryption/index.html)
