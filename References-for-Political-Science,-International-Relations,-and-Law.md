@@ -33,4 +33,4 @@ tl;dr: social engineering, malware
 * [Stuxnet Malware Analysis Paper (CodeProject) --a technical analysis](http://www.codeproject.com/Articles/246545/Stuxnet-Malware-Analysis-Paper)
 
 ##On Mobile Encryption
-* [Android phones are easier for police to crack than iPhones](http://money.cnn.com/2016/02/25/technology/android-apple-police-encryption/index.html)
+* [Android phones are easier for police to crack than iPhones (CNN)](http://money.cnn.com/2016/02/25/technology/android-apple-police-encryption/index.html)
