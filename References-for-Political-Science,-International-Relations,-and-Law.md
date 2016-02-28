@@ -44,4 +44,3 @@ tl;dr: social engineering, malware
 * [US School Agrees to Pay $8,500 to Get Rid of Ransomware (Softpedia)](http://news.softpedia.com/news/us-school-agrees-to-pay-8-500-to-get-rid-of-ransomware-500684.shtml)
 * [Ransomware takes Hollywood hospital offline, $3.6M demanded by attackers (CSO Online)](http://www.csoonline.com/article/3033160/security/ransomware-takes-hollywood-hospital-offline-36m-demanded-by-attackers.html)(http://www.csoonline.com/article/3033160/security/ransomware-takes-hollywood-hospital-offline-36m-demanded-by-attackers.html)
 * [Hospital paid 17K ransom to hackers of its computer network (AP)](http://bigstory.ap.org/article/d89e63ffea8b46d98583bfe06cf2c5af/hospital-paid-17k-ransom-hackers-its-computer-network)
-* []
