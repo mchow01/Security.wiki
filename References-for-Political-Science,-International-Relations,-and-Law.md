@@ -33,7 +33,8 @@ tl;dr: social engineering, malware
 * [Stuxnet Malware Analysis Paper (CodeProject) --a technical analysis](http://www.codeproject.com/Articles/246545/Stuxnet-Malware-Analysis-Paper)
 
 ##On Mobile Encryption
-* [Apple's open letter]()
+* [CSAIL report: Giving government special access to data poses major security risks](https://news.mit.edu/2015/csail-report-government-access-data-major-security-risks-0707)
+* [Apple's open letter](https://www.apple.com/customer-letter/)
 * [Who Sets the Rules of the Privacy and Security Game? by Jennifer Granick](https://www.justsecurity.org/29446/sets-rules-privacy-security-game/)
 * [Android phones are easier for police to crack than iPhones (CNN)](http://money.cnn.com/2016/02/25/technology/android-apple-police-encryption/index.html)
 * ["A very good summary of the technical issues in Apple v. FBI" from @SteveBellovin https://twitter.com/SteveBellovin/status/703414902594125824](http://jis.qyv.name/home/pages/20160226)
