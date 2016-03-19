@@ -18,6 +18,7 @@ tl;dr: denial of service, malware
 * [Everything We Know About Ukraine’s Power Plant Hack (Wired)](http://www.wired.com/2016/01/everything-we-know-about-ukraines-power-plant-hack/)
 * [The Malware That Led to the Ukrainian Blackout (Motherboard)](https://motherboard.vice.com/read/the-malware-that-led-to-the-ukrainian-blackout)
 * [DHS ICS-CERT Alert (IR-ALERT-H-16-056-01) Cyber-Attack Against Ukrainian Critical Infrastructure](https://ics-cert.us-cert.gov/alerts/IR-ALERT-H-16-056-01)
+* [Lessons From The Ukraine Electric Grid Hack (Dark Reading)](http://www.darkreading.com/vulnerabilities---threats/lessons-from-the-ukraine-electric-grid-hack/d/d-id/1324743?_mc=sm_dr_editor_kellyjacksonhiggins)
 
 ##On the Israel Electricity Authority Incident
 tl;dr: social engineering, malware
