@@ -1,12 +1,12 @@
 ##Who Paid the Ransom
 * [(Melrose, MA) Melrose Police Pay 1 Bitcoin to Get Rid of Ransomware](https://www.cryptocoinsnews.com/melrose-police-pay-1-bitcoin-to-get-rid-of-ransomware/)
 * [(Tewksbury, MA) Police Pay Off Ransomware Operators, Again (Dark Reading)](http://www.darkreading.com/attacks-breaches/police-pay-off-ransomware-operators-again/d/d-id/1319918)
-* [US School Agrees to Pay $8,500 to Get Rid of Ransomware (Softpedia)](http://news.softpedia.com/news/us-school-agrees-to-pay-8-500-to-get-rid-of-ransomware-500684.shtml)
-* [Hospital paid 17K ransom to hackers of its computer network (AP)](http://bigstory.ap.org/article/d89e63ffea8b46d98583bfe06cf2c5af/hospital-paid-17k-ransom-hackers-its-computer-network)
+* [(Horry County School District in South Carolina) US School Agrees to Pay $8,500 to Get Rid of Ransomware (Softpedia)](http://news.softpedia.com/news/us-school-agrees-to-pay-8-500-to-get-rid-of-ransomware-500684.shtml)
+* [(Hollywood Presbyterian Medical Center) Hospital paid 17K ransom to hackers of its computer network (AP)](http://bigstory.ap.org/article/d89e63ffea8b46d98583bfe06cf2c5af/hospital-paid-17k-ransom-hackers-its-computer-network)
   * [Ransomware takes Hollywood hospital offline, $3.6M demanded by attackers (CSO Online)](http://www.csoonline.com/article/3033160/security/ransomware-takes-hollywood-hospital-offline-36m-demanded-by-attackers.html)
-* [Hospital Declares ‘Internal State of Emergency’ After Ransomware Infection (Krebs on Security)](http://krebsonsecurity.com/2016/03/hospital-declares-internet-state-of-emergency-after-ransomware-infection/)
-* [Cloquet schools suffer 'ransomware' attack (Duluth News Tribune)](http://www.duluthnewstribune.com/news/crime/3989320-cloquet-schools-suffer-ransomware-attack)
-* [These hackers can hold a town (Plainfield, NJ) hostage. And they want ransom — paid in bitcoin (WaPo)](https://www.washingtonpost.com/world/national-security/these-hackers-can-hold-a-town-hostage-and-they-want-ransom--paid-in-bitcoin/2016/03/18/1a2e2494-eba9-11e5-bc08-3e03a5b41910_story.html)
+* [(Methodist Hospital in Henderson, KY) Hospital Declares ‘Internal State of Emergency’ After Ransomware Infection (Krebs on Security)](http://krebsonsecurity.com/2016/03/hospital-declares-internet-state-of-emergency-after-ransomware-infection/)
+* [Cloquet School District in Duluth, MN) Cloquet schools suffer 'ransomware' attack (Duluth News Tribune)](http://www.duluthnewstribune.com/news/crime/3989320-cloquet-schools-suffer-ransomware-attack)
+* [(Plainfield, NJ) These hackers can hold a town hostage. And they want ransom — paid in bitcoin (WaPo)](https://www.washingtonpost.com/world/national-security/these-hackers-can-hold-a-town-hostage-and-they-want-ransom--paid-in-bitcoin/2016/03/18/1a2e2494-eba9-11e5-bc08-3e03a5b41910_story.html)
 
 ##On the Office of Personnel Management (OPM) Incident
 tl;dr: malware, social engineering
