@@ -1,4 +1,4 @@
-##Who Paid the Ransom
+##On Ransomware --And Who Paid the Ransom
 * [(Melrose, MA) Melrose Police Pay 1 Bitcoin to Get Rid of Ransomware](https://www.cryptocoinsnews.com/melrose-police-pay-1-bitcoin-to-get-rid-of-ransomware/)
 * [(Tewksbury, MA) Police Pay Off Ransomware Operators, Again (Dark Reading)](http://www.darkreading.com/attacks-breaches/police-pay-off-ransomware-operators-again/d/d-id/1319918)
 * [(Horry County School District in South Carolina) US School Agrees to Pay $8,500 to Get Rid of Ransomware (Softpedia)](http://news.softpedia.com/news/us-school-agrees-to-pay-8-500-to-get-rid-of-ransomware-500684.shtml)
