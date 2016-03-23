@@ -21,6 +21,7 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [Navy Wants to Unplug From Some Networks to Stay Ahead of Cyberattacks (Military.com)](http://www.military.com/daily-news/2016/02/19/navy-wants-to-unplug-from-some-networks-stay-ahead-cyberattacks.html)
 * [U.S. Power Producers Seeking to Stem Grid Cybersecurity Threats (Bloomberg)](http://www.bloomberg.com/news/articles/2016-02-25/u-s-power-producers-seeking-to-stem-grid-cybersecurity-threats)
 * [U.S. to Blame Iran for Cyber Attack on Small NY Dam: Sources (NYT)](http://www.nytimes.com/reuters/2016/03/10/world/middleeast/10reuters-usa-iran-cyber.html)
+* [Hackers Modify Water Treatment Parameters by Accident (Softpedia)](http://news.softpedia.com/news/hackers-modify-water-treatment-parameters-by-accident-502043.shtml)
 
 ##On the Ukraine Power Plant Incident
 tl;dr: denial of service, malware
