@@ -8,6 +8,7 @@
 * [(Cloquet School District in Duluth, MN) Cloquet schools suffer 'ransomware' attack (Duluth News Tribune)](http://www.duluthnewstribune.com/news/crime/3989320-cloquet-schools-suffer-ransomware-attack)
 * [(Plainfield, NJ) These hackers can hold a town hostage. And they want ransom — paid in bitcoin (WaPo)](https://www.washingtonpost.com/world/national-security/these-hackers-can-hold-a-town-hostage-and-they-want-ransom--paid-in-bitcoin/2016/03/18/1a2e2494-eba9-11e5-bc08-3e03a5b41910_story.html)
 * [(Germany) German hospitals being held ransom by cyber attackers (IT Governance)](http://www.itgovernance.co.uk/blog/now-two-german-hospitals-also-being-held-ransom-by-cyber-attackers/)
+* [(Washington D.C.) Washington's MedStar Health shuts down computers after virus (Reuters)](http://www.reuters.com/article/us-usa-cyber-medstar-idUSKCN0WU1O9)
 
 ##On the Office of Personnel Management (OPM) Incident
 tl;dr: malware, social engineering
