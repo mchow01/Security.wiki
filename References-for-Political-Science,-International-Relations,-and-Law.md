@@ -21,7 +21,7 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [Top US Undergraduate Computer Science Programs Skip Cybersecurity Classes (DarkReading)](http://www.darkreading.com/vulnerabilities---threats/top-us-undergraduate-computer-science-programs-skip-cybersecurity-classes/d/d-id/1325024)
 * [U.S. government worse than all major industries on cyber security: report (Reuters)](http://www.reuters.com/article/us-usa-cybersecurity-rankings-idUSKCN0XB27K)
 
-##On The Encryption Debate
+##On the Encryption Debate
 * [CSAIL report: Giving government special access to data poses major security risks](https://news.mit.edu/2015/csail-report-government-access-data-major-security-risks-0707)
 * [Apple's open letter](https://www.apple.com/customer-letter/)
 * [Who Sets the Rules of the Privacy and Security Game? by Jennifer Granick](https://www.justsecurity.org/29446/sets-rules-privacy-security-game/)
