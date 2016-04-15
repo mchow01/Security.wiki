@@ -21,6 +21,15 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [Top US Undergraduate Computer Science Programs Skip Cybersecurity Classes (DarkReading)](http://www.darkreading.com/vulnerabilities---threats/top-us-undergraduate-computer-science-programs-skip-cybersecurity-classes/d/d-id/1325024)
 * [U.S. government worse than all major industries on cyber security: report (Reuters)](http://www.reuters.com/article/us-usa-cybersecurity-rankings-idUSKCN0XB27K)
 
+##On The Encryption Debate
+* [CSAIL report: Giving government special access to data poses major security risks](https://news.mit.edu/2015/csail-report-government-access-data-major-security-risks-0707)
+* [Apple's open letter](https://www.apple.com/customer-letter/)
+* [Who Sets the Rules of the Privacy and Security Game? by Jennifer Granick](https://www.justsecurity.org/29446/sets-rules-privacy-security-game/)
+* [Android phones are easier for police to crack than iPhones (CNN)](http://money.cnn.com/2016/02/25/technology/android-apple-police-encryption/index.html)
+* ["A very good summary of the technical issues in Apple v. FBI" from @SteveBellovin https://twitter.com/SteveBellovin/status/703414902594125824](http://jis.qyv.name/home/pages/20160226)
+* [San Bernardino Shooter's iCloud Password Changed While iPhone was in Government Possession (ABC News)](http://abcnews.go.com/US/san-bernardino-shooters-apple-id-passcode-changed-government/story?id=37066070)
+* [Ron Wyden vows to filibuster anti-cryptography bill (Boing Bong)](https://boingboing.net/2016/04/14/ron-wyden-vows-to-filibuster-a.html)
+
 ##On the Office of Personnel Management (OPM) Incident
 tl;dr: malware, social engineering
 * ["EPIC" fail—how OPM hackers tapped the mother lode of espionage data (ArsTechnica)](http://arstechnica.com/security/2015/06/epic-fail-how-opm-hackers-tapped-the-mother-lode-of-espionage-data/)
@@ -48,12 +57,4 @@ tl;dr: social engineering, malware
 
 ##On Stuxnet
 * [Stuxnet Malware Analysis Paper (CodeProject) --a technical analysis](http://www.codeproject.com/Articles/246545/Stuxnet-Malware-Analysis-Paper)
-
-##On Mobile Encryption
-* [CSAIL report: Giving government special access to data poses major security risks](https://news.mit.edu/2015/csail-report-government-access-data-major-security-risks-0707)
-* [Apple's open letter](https://www.apple.com/customer-letter/)
-* [Who Sets the Rules of the Privacy and Security Game? by Jennifer Granick](https://www.justsecurity.org/29446/sets-rules-privacy-security-game/)
-* [Android phones are easier for police to crack than iPhones (CNN)](http://money.cnn.com/2016/02/25/technology/android-apple-police-encryption/index.html)
-* ["A very good summary of the technical issues in Apple v. FBI" from @SteveBellovin https://twitter.com/SteveBellovin/status/703414902594125824](http://jis.qyv.name/home/pages/20160226)
-* [San Bernardino Shooter's iCloud Password Changed While iPhone was in Government Possession (ABC News)](http://abcnews.go.com/US/san-bernardino-shooters-apple-id-passcode-changed-government/story?id=37066070)
 
