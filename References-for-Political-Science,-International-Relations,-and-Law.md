@@ -10,12 +10,6 @@
 * [(Germany) German hospitals being held ransom by cyber attackers (IT Governance)](http://www.itgovernance.co.uk/blog/now-two-german-hospitals-also-being-held-ransom-by-cyber-attackers/)
 * [(Washington D.C.) Washington's MedStar Health shuts down computers after virus (Reuters)](http://www.reuters.com/article/us-usa-cyber-medstar-idUSKCN0WU1O9)
 
-##On the Office of Personnel Management (OPM) Incident
-tl;dr: malware, social engineering
-* ["EPIC" fail—how OPM hackers tapped the mother lode of espionage data (ArsTechnica)](http://arstechnica.com/security/2015/06/epic-fail-how-opm-hackers-tapped-the-mother-lode-of-espionage-data/)
-* [FBI, DHS Share Lessons Learned from OPM Hack (OpenDNS)](https://blog.opendns.com/2016/01/26/fbi-dhs-share-opm-security-lessons-learned/)
-* [After OPM Hack, Security-Clearance Requests Will Run Through the Pentagon (Defense One)](http://www.defenseone.com/management/2016/01/after-opm-hack-security-clearance-requests-will-run-through-pentagon/125354/)
-
 ##On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [US Homeland Security’s $6B Firewall Has More Than a Few Frightening Blind Spots (Defense One)](http://www.defenseone.com/technology/2016/01/us-homeland-securitys-6b-firewall-has-more-few-frightening-blind-spots/125528/)
@@ -24,6 +18,14 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [U.S. Power Producers Seeking to Stem Grid Cybersecurity Threats (Bloomberg)](http://www.bloomberg.com/news/articles/2016-02-25/u-s-power-producers-seeking-to-stem-grid-cybersecurity-threats)
 * [U.S. to Blame Iran for Cyber Attack on Small NY Dam: Sources (NYT)](http://www.nytimes.com/reuters/2016/03/10/world/middleeast/10reuters-usa-iran-cyber.html)
 * [Hackers Modify Water Treatment Parameters by Accident (Softpedia)](http://news.softpedia.com/news/hackers-modify-water-treatment-parameters-by-accident-502043.shtml)
+* [Top US Undergraduate Computer Science Programs Skip Cybersecurity Classes (DarkReading)](http://www.darkreading.com/vulnerabilities---threats/top-us-undergraduate-computer-science-programs-skip-cybersecurity-classes/d/d-id/1325024)
+* [U.S. government worse than all major industries on cyber security: report (Reuters)](http://www.reuters.com/article/us-usa-cybersecurity-rankings-idUSKCN0XB27K)
+
+##On the Office of Personnel Management (OPM) Incident
+tl;dr: malware, social engineering
+* ["EPIC" fail—how OPM hackers tapped the mother lode of espionage data (ArsTechnica)](http://arstechnica.com/security/2015/06/epic-fail-how-opm-hackers-tapped-the-mother-lode-of-espionage-data/)
+* [FBI, DHS Share Lessons Learned from OPM Hack (OpenDNS)](https://blog.opendns.com/2016/01/26/fbi-dhs-share-opm-security-lessons-learned/)
+* [After OPM Hack, Security-Clearance Requests Will Run Through the Pentagon (Defense One)](http://www.defenseone.com/management/2016/01/after-opm-hack-security-clearance-requests-will-run-through-pentagon/125354/)
 
 ##On the Ukraine Power Plant Incident
 tl;dr: denial of service, malware
