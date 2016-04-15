@@ -28,6 +28,7 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [Android phones are easier for police to crack than iPhones (CNN)](http://money.cnn.com/2016/02/25/technology/android-apple-police-encryption/index.html)
 * ["A very good summary of the technical issues in Apple v. FBI" from @SteveBellovin https://twitter.com/SteveBellovin/status/703414902594125824](http://jis.qyv.name/home/pages/20160226)
 * [San Bernardino Shooter's iCloud Password Changed While iPhone was in Government Possession (ABC News)](http://abcnews.go.com/US/san-bernardino-shooters-apple-id-passcode-changed-government/story?id=37066070)
+* [FBI says it might be able to break into seized iPhone, judge cancels order to aid decryption (ArsTechnica)](http://arstechnica.com/tech-policy/2016/03/fbi-says-it-might-be-able-to-break-into-seized-iphone-wants-hearing-vacated/)
 * [Ron Wyden vows to filibuster anti-cryptography bill (Boing Bong)](https://boingboing.net/2016/04/14/ron-wyden-vows-to-filibuster-a.html)
 
 ##On the Office of Personnel Management (OPM) Incident
