@@ -9,6 +9,7 @@
 * [(Plainfield, NJ) These hackers can hold a town hostage. And they want ransom — paid in bitcoin (WaPo)](https://www.washingtonpost.com/world/national-security/these-hackers-can-hold-a-town-hostage-and-they-want-ransom--paid-in-bitcoin/2016/03/18/1a2e2494-eba9-11e5-bc08-3e03a5b41910_story.html)
 * [(Germany) German hospitals being held ransom by cyber attackers (IT Governance)](http://www.itgovernance.co.uk/blog/now-two-german-hospitals-also-being-held-ransom-by-cyber-attackers/)
 * [(Washington D.C.) Washington's MedStar Health shuts down computers after virus (Reuters)](http://www.reuters.com/article/us-usa-cyber-medstar-idUSKCN0WU1O9)
+* [(Calgary, Alberta) Bitcoin ransom demanded by hackers of Calgary wine store (CBC)](http://www.cbc.ca/news/canada/calgary/kensington-wine-market-bitcoin-ransom-1.3359427)
 
 ##On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
