@@ -11,6 +11,7 @@
 * [(Washington D.C.) Washington's MedStar Health shuts down computers after virus (Reuters)](http://www.reuters.com/article/us-usa-cyber-medstar-idUSKCN0WU1O9)
 * [(Calgary, Alberta) Bitcoin ransom demanded by hackers of Calgary wine store (CBC)](http://www.cbc.ca/news/canada/calgary/kensington-wine-market-bitcoin-ransom-1.3359427)
 * [(Calgary, Alberta) University of Calgary Pays $20K Following Ransomware Attack (Threatpost)](https://threatpost.com/university-of-calgary-pays-20k-following-ransomware-attack/118562/)
+* [NASCAR Team Pays Ransomware Fee to Recover Files Worth $2 Million (Softpedia)](http://news.softpedia.com/news/nascar-team-pays-ransomware-fee-to-recover-files-worth-2-million-505641.shtml)
 
 ##On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
