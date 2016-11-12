@@ -13,6 +13,7 @@
 * [(Calgary, Alberta) University of Calgary Pays $20K Following Ransomware Attack (Threatpost)](https://threatpost.com/university-of-calgary-pays-20k-following-ransomware-attack/118562/)
 * [NASCAR Team Pays Ransomware Fee to Recover Files Worth $2 Million (Softpedia)](http://news.softpedia.com/news/nascar-team-pays-ransomware-fee-to-recover-files-worth-2-million-505641.shtml)
 * [(Madison County, Indiana) Ransomware attack forces Madison County, Indiana to pay up (StateScoop)](http://statescoop.com/madison-county-indiana-hit-by-ransomware-attack)
+
 ##On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [US Homeland Security’s $6B Firewall Has More Than a Few Frightening Blind Spots (Defense One)](http://www.defenseone.com/technology/2016/01/us-homeland-securitys-6b-firewall-has-more-few-frightening-blind-spots/125528/)
