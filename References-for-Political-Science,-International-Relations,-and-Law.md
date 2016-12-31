@@ -20,6 +20,7 @@
 * [(Calgary, Alberta) University of Calgary Pays $20K Following Ransomware Attack (Threatpost)](https://threatpost.com/university-of-calgary-pays-20k-following-ransomware-attack/118562/)
 * [NASCAR Team Pays Ransomware Fee to Recover Files Worth $2 Million (Softpedia)](http://news.softpedia.com/news/nascar-team-pays-ransomware-fee-to-recover-files-worth-2-million-505641.shtml)
 * [(Madison County, Indiana) Ransomware attack forces Madison County, Indiana to pay up (StateScoop)](http://statescoop.com/madison-county-indiana-hit-by-ransomware-attack)
+* [(Allegheny County, PA) Pennsylvania State Prosecutor's Office Paid Ransom In 'Avalanche' Ransomware Attack (Dark Reading)](http://www.darkreading.com/attacks-breaches/pennsylvania-state-prosecutors-office-paid-ransom-in-avalanche-ransomware-attack-/d/d-id/1327652)
 * [70 Percent of Enterprise Ransomware Victims Paid Up, Data Shows (On the Wire)](https://www.onthewire.io/70-percent-of-enterprise-ransomware-victims-paid-up-data-shows/)
 
 ##On the Security of U.S. Government Systems
