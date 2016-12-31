@@ -3,6 +3,7 @@
 * [Critiques of the DHS/FBI’s GRIZZLY STEPPE Report (Robert M. Lee)](http://www.robertmlee.org/critiques-of-the-dhsfbis-grizzly-steppe-report/)
 * [US Govt Data Shows Russia Used Outdated Ukrainian PHP Malware (Wordfence)](https://www.wordfence.com/blog/2016/12/russia-malware-ip-hack/)
 * [Grizzly Steppe IP and Hash Analysis (JerryGamblin)](http://jerrygamblin.com/2016/12/30/grizzly-steppe-ip-and-hash-analysis/)
+* [How Russia Recruited Elite Hackers for Its Cyberwar (NYT)](http://www.nytimes.com/2016/12/29/world/europe/how-russia-recruited-elite-hackers-for-its-cyberwar.html)
 
 ##On Ransomware --And Who Paid the Ransom
 * [(Melrose, MA) Melrose Police Pay 1 Bitcoin to Get Rid of Ransomware](https://www.cryptocoinsnews.com/melrose-police-pay-1-bitcoin-to-get-rid-of-ransomware/)
