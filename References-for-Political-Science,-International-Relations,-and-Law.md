@@ -1,3 +1,9 @@
+##On Russia
+* [GRIZZLY STEPPE – Russian Malicious Cyber Activity (US-CERT)](https://www.us-cert.gov/sites/default/files/publications/JAR_16-20296A_GRIZZLY%20STEPPE-2016-1229.pdf)
+* [Critiques of the DHS/FBI’s GRIZZLY STEPPE Report (Robert M. Lee)](http://www.robertmlee.org/critiques-of-the-dhsfbis-grizzly-steppe-report/)
+* [US Govt Data Shows Russia Used Outdated Ukrainian PHP Malware (Wordfence)](https://www.wordfence.com/blog/2016/12/russia-malware-ip-hack/)
+* [Grizzly Steppe IP and Hash Analysis (JerryGamblin)](http://jerrygamblin.com/2016/12/30/grizzly-steppe-ip-and-hash-analysis/)
+
 ##On Ransomware --And Who Paid the Ransom
 * [(Melrose, MA) Melrose Police Pay 1 Bitcoin to Get Rid of Ransomware](https://www.cryptocoinsnews.com/melrose-police-pay-1-bitcoin-to-get-rid-of-ransomware/)
 * [(Tewksbury, MA) Police Pay Off Ransomware Operators, Again (Dark Reading)](http://www.darkreading.com/attacks-breaches/police-pay-off-ransomware-operators-again/d/d-id/1319918)
@@ -56,12 +62,11 @@ tl;dr: social engineering, malware
 * [Israel's electric authority hit by "severe" hack attack (ArsTechnica)](http://arstechnica.com/security/2016/01/israels-electric-grid-hit-by-severe-hack-attack/)
 * [We’re Crying Wolf Over Nonexistent Infrastructure Hackers (Motherboard)](https://motherboard.vice.com/read/were-crying-wolf-over-nonexistent-infrastructure-hackers)
 
-##On Zero Days
-* [NSA's Hacker-in-Chief: We Don't Need Zero-Days To Get Inside Your Network (Motherboard)](https://motherboard.vice.com/read/nsas-hacker-in-chief-we-dont-need-zero-days-to-get-inside-your-network-rob-boyce)
-
 ##On China
 * [Why China hacks the world (Christian Science Monitor)](http://www.csmonitor.com/World/Asia-Pacific/2016/0131/Why-China-hacks-the-world)
 
 ##On Stuxnet
 * [Stuxnet Malware Analysis Paper (CodeProject) --a technical analysis](http://www.codeproject.com/Articles/246545/Stuxnet-Malware-Analysis-Paper)
 
+##On Zero Days
+* [NSA's Hacker-in-Chief: We Don't Need Zero-Days To Get Inside Your Network (Motherboard)](https://motherboard.vice.com/read/nsas-hacker-in-chief-we-dont-need-zero-days-to-get-inside-your-network-rob-boyce)
