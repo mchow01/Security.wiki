@@ -23,6 +23,7 @@
 * [(Madison County, Indiana) Ransomware attack forces Madison County, Indiana to pay up (StateScoop)](http://statescoop.com/madison-county-indiana-hit-by-ransomware-attack)
 * [(Allegheny County, PA) Pennsylvania State Prosecutor's Office Paid Ransom In 'Avalanche' Ransomware Attack (Dark Reading)](http://www.darkreading.com/attacks-breaches/pennsylvania-state-prosecutors-office-paid-ransom-in-avalanche-ransomware-attack-/d/d-id/1327652)
 * [70 Percent of Enterprise Ransomware Victims Paid Up, Data Shows (On the Wire)](https://www.onthewire.io/70-percent-of-enterprise-ransomware-victims-paid-up-data-shows/)
+* [(Los Angeles, CA) Los Angeles college pays hacker ($28,000) student data compromised (KSBY)](http://www.ksby.com/story/34215129/los-angeles-college-pays-hacker-student-data-compromised)
 
 ##On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
