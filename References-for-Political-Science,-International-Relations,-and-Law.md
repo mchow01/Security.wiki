@@ -24,6 +24,10 @@
 * [(Allegheny County, PA) Pennsylvania State Prosecutor's Office Paid Ransom In 'Avalanche' Ransomware Attack (Dark Reading)](http://www.darkreading.com/attacks-breaches/pennsylvania-state-prosecutors-office-paid-ransom-in-avalanche-ransomware-attack-/d/d-id/1327652)
 * [70 Percent of Enterprise Ransomware Victims Paid Up, Data Shows (On the Wire)](https://www.onthewire.io/70-percent-of-enterprise-ransomware-victims-paid-up-data-shows/)
 * [(Los Angeles, CA) Los Angeles college pays hacker ($28,000) student data compromised (KSBY)](http://www.ksby.com/story/34215129/los-angeles-college-pays-hacker-student-data-compromised)
+* [Half of Ransomware Victims Pay Criminals' Demands to Recover Data (Threatpost)](https://threatpost.com/half-of-ransomware-victims-pay-criminals-demands-to-recover-data/123350/)
+* [(Cockrell Hill, TX) Police Department Loses Years Worth of Evidence in Ransomware Incident (bleepingcomputer.com)](https://www.bleepingcomputer.com/news/security/police-department-loses-years-worth-of-evidence-in-ransomware-incident/)
+* [(Austria) Hotel ransomed by hackers as guests locked in rooms (The Local)](http://www.thelocal.at/20170128/hotel-ransomed-by-hackers-as-guests-locked-in-rooms)
+* [(Washington D.C.) Hackers hit D.C. police closed-circuit camera network, city officials disclose](http://www.witn.com/content/news/Hackers-hit-DC-police-closed-circuit-camera-network-city-officials-disclose-412037575.html)
 
 ##On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
