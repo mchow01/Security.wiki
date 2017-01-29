@@ -27,7 +27,7 @@
 * [Half of Ransomware Victims Pay Criminals' Demands to Recover Data (Threatpost)](https://threatpost.com/half-of-ransomware-victims-pay-criminals-demands-to-recover-data/123350/)
 * [(Cockrell Hill, TX) Police Department Loses Years Worth of Evidence in Ransomware Incident (bleepingcomputer.com)](https://www.bleepingcomputer.com/news/security/police-department-loses-years-worth-of-evidence-in-ransomware-incident/)
 * [(Austria) Hotel ransomed by hackers as guests locked in rooms (The Local)](http://www.thelocal.at/20170128/hotel-ransomed-by-hackers-as-guests-locked-in-rooms)
-* [(Washington D.C.) Hackers hit D.C. police closed-circuit camera network, city officials disclose](http://www.witn.com/content/news/Hackers-hit-DC-police-closed-circuit-camera-network-city-officials-disclose-412037575.html)
+* [(Washington D.C.) Hackers hit D.C. police closed-circuit camera network, city officials disclose (WaPo)](https://www.washingtonpost.com/local/public-safety/hackers-hit-dc-police-closed-circuit-camera-network-city-officials-disclose/2017/01/27/d285a4a4-e4f5-11e6-ba11-63c4b4fb5a63_story.html)
 
 ##On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
