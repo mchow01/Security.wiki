@@ -42,6 +42,7 @@
   * Discussion on Hacker News: https://news.ycombinator.com/item?id=14326439
 * [Mass cyberattack strikes computer systems worldwide Live updates (RT)](https://www.rt.com/news/388165-mass-cyberattack-strikes-globally/)
 * [Malware, described in leaked NSA documents, cripples computers worldwide (Washington Post)](https://www.washingtonpost.com/world/hospitals-across-england-report-it-failure-amid-suspected-major-cyber-attack/2017/05/12/84e3dc5e-3723-11e7-b373-418f6849a004_story.html)
+* ['My heart surgery was cancelled' (BBC)](http://www.bbc.com/news/live/39901370)
 
 ## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
@@ -53,7 +54,6 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [Hackers Modify Water Treatment Parameters by Accident (Softpedia)](http://news.softpedia.com/news/hackers-modify-water-treatment-parameters-by-accident-502043.shtml)
 * [Top US Undergraduate Computer Science Programs Skip Cybersecurity Classes (DarkReading)](http://www.darkreading.com/vulnerabilities---threats/top-us-undergraduate-computer-science-programs-skip-cybersecurity-classes/d/d-id/1325024)
 * [U.S. government worse than all major industries on cyber security: report (Reuters)](http://www.reuters.com/article/us-usa-cybersecurity-rankings-idUSKCN0XB27K)
-* ['My heart surgery was cancelled' (BBC)](http://www.bbc.com/news/live/39901370)
 
 ## On the Encryption Debate
 * [CSAIL report: Giving government special access to data poses major security risks](https://news.mit.edu/2015/csail-report-government-access-data-major-security-risks-0707)
