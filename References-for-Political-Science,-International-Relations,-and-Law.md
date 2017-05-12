@@ -30,7 +30,16 @@
 * [(Washington D.C.) Hackers hit D.C. police closed-circuit camera network, city officials disclose (WaPo)](https://www.washingtonpost.com/local/public-safety/hackers-hit-dc-police-closed-circuit-camera-network-city-officials-disclose/2017/01/27/d285a4a4-e4f5-11e6-ba11-63c4b4fb5a63_story.html)
 
 ### On the WannaCry Ransomware Attack on May 12, 2017
-* Fact sheet (https://gist.github.com/rain-1/989428fa5504f378b993ee6efbc0b168)
+* Fact sheet: https://gist.github.com/rain-1/989428fa5504f378b993ee6efbc0b168
+* WANNACRY RSA keys in PEM format: https://pastebin.com/SNBdGbJh
+* WannaCry/Wcry Ransomware: https://otx.alienvault.com/pulse/5916115b0d3cde73f7669850/
+* [NHS services in England and Scotland hit by global cyber-attack (The Guardian)](https://www.theguardian.com/society/2017/may/12/hospitals-across-england-hit-by-large-scale-cyber-attack)
+  * Discussion on Hacker News: https://news.ycombinator.com/item?id=14324129
+* [Telefonica Tells Employees to Shut Down Computers Amid Massive Ransomware Outbreak (BleepingComputer)](https://www.bleepingcomputer.com/news/security/telefonica-tells-employees-to-shut-down-computers-amid-massive-ransomware-outbreak/)
+* [Leaked NSA Exploit Spreading Ransomware Worldwide (Threatpost)](https://threatpost.com/leaked-nsa-exploit-spreading-ransomware-worldwide/125654/)
+* [An NSA-derived ransomware worm is shutting down computers worldwide (Ars Technica)](https://arstechnica.com/security/2017/05/an-nsa-derived-ransomware-worm-is-shutting-down-computers-worldwide/)
+* [Hackers Hit Dozens of Countries Exploiting Stolen N.S.A. Tool (NYT)](https://mobile.nytimes.com/2017/05/12/world/europe/uk-national-health-service-cyberattack.html)
+  * Discussion on Hacker News: https://news.ycombinator.com/item?id=14326439
 
 ## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
