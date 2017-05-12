@@ -40,7 +40,7 @@
 * [An NSA-derived ransomware worm is shutting down computers worldwide (Ars Technica)](https://arstechnica.com/security/2017/05/an-nsa-derived-ransomware-worm-is-shutting-down-computers-worldwide/)
 * [Hackers Hit Dozens of Countries Exploiting Stolen N.S.A. Tool (NYT)](https://mobile.nytimes.com/2017/05/12/world/europe/uk-national-health-service-cyberattack.html)
   * Discussion on Hacker News: https://news.ycombinator.com/item?id=14326439
-
+* [Mass cyberattack strikes computer systems worldwide Live updates (RT)](https://www.rt.com/news/388165-mass-cyberattack-strikes-globally/)
 ## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [US Homeland Security’s $6B Firewall Has More Than a Few Frightening Blind Spots (Defense One)](http://www.defenseone.com/technology/2016/01/us-homeland-securitys-6b-firewall-has-more-few-frightening-blind-spots/125528/)
