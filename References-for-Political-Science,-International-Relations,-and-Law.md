@@ -1,4 +1,4 @@
-##On Russia
+## On Russia
 * [GRIZZLY STEPPE – Russian Malicious Cyber Activity (US-CERT)](https://www.us-cert.gov/sites/default/files/publications/JAR_16-20296A_GRIZZLY%20STEPPE-2016-1229.pdf)
 * [Critiques of the DHS/FBI’s GRIZZLY STEPPE Report (Robert M. Lee)](http://www.robertmlee.org/critiques-of-the-dhsfbis-grizzly-steppe-report/)
 * [US Govt Data Shows Russia Used Outdated Ukrainian PHP Malware (Wordfence)](https://www.wordfence.com/blog/2016/12/russia-malware-ip-hack/)
@@ -6,7 +6,7 @@
 * [How Russia Recruited Elite Hackers for Its Cyberwar (NYT)](http://www.nytimes.com/2016/12/29/world/europe/how-russia-recruited-elite-hackers-for-its-cyberwar.html)
 * [Some notes on IoCs (ErrataSec)](http://blog.erratasec.com/2016/12/some-notes-on-iocs.html)
 
-##On Ransomware --And Who Paid the Ransom
+## On Ransomware --And Who Paid the Ransom
 * [(Melrose, MA) Melrose Police Pay 1 Bitcoin to Get Rid of Ransomware](https://www.cryptocoinsnews.com/melrose-police-pay-1-bitcoin-to-get-rid-of-ransomware/)
 * [(Tewksbury, MA) Police Pay Off Ransomware Operators, Again (Dark Reading)](http://www.darkreading.com/attacks-breaches/police-pay-off-ransomware-operators-again/d/d-id/1319918)
 * [(Horry County School District in South Carolina) US School Agrees to Pay $8,500 to Get Rid of Ransomware (Softpedia)](http://news.softpedia.com/news/us-school-agrees-to-pay-8-500-to-get-rid-of-ransomware-500684.shtml)
@@ -29,7 +29,7 @@
 * [(Austria) Hotel ransomed by hackers as guests locked in rooms (The Local)](http://www.thelocal.at/20170128/hotel-ransomed-by-hackers-as-guests-locked-in-rooms)
 * [(Washington D.C.) Hackers hit D.C. police closed-circuit camera network, city officials disclose (WaPo)](https://www.washingtonpost.com/local/public-safety/hackers-hit-dc-police-closed-circuit-camera-network-city-officials-disclose/2017/01/27/d285a4a4-e4f5-11e6-ba11-63c4b4fb5a63_story.html)
 
-##On the Security of U.S. Government Systems
+## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [US Homeland Security’s $6B Firewall Has More Than a Few Frightening Blind Spots (Defense One)](http://www.defenseone.com/technology/2016/01/us-homeland-securitys-6b-firewall-has-more-few-frightening-blind-spots/125528/)
 * [Top five U.S. defense contractors bungle commercial cybersecurity market opportunity (CSO Online)](http://www.csoonline.com/article/3027383/security/top-five-u-s-defense-contractors-bungle-commercial-cybersecurity-market-opportunity.html)
@@ -40,7 +40,7 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [Top US Undergraduate Computer Science Programs Skip Cybersecurity Classes (DarkReading)](http://www.darkreading.com/vulnerabilities---threats/top-us-undergraduate-computer-science-programs-skip-cybersecurity-classes/d/d-id/1325024)
 * [U.S. government worse than all major industries on cyber security: report (Reuters)](http://www.reuters.com/article/us-usa-cybersecurity-rankings-idUSKCN0XB27K)
 
-##On the Encryption Debate
+## On the Encryption Debate
 * [CSAIL report: Giving government special access to data poses major security risks](https://news.mit.edu/2015/csail-report-government-access-data-major-security-risks-0707)
 * [Apple's open letter](https://www.apple.com/customer-letter/)
 * [Who Sets the Rules of the Privacy and Security Game? by Jennifer Granick](https://www.justsecurity.org/29446/sets-rules-privacy-security-game/)
@@ -52,13 +52,13 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [The Senate's Draft Encryption Bill Is 'Ludicrous, Dangerous, Technically Illiterate' (Wired)](http://www.wired.com/2016/04/senates-draft-encryption-bill-privacy-nightmare/)
 * [Ron Wyden vows to filibuster anti-cryptography bill (Boing Bong)](https://boingboing.net/2016/04/14/ron-wyden-vows-to-filibuster-a.html)
 
-##On the Office of Personnel Management (OPM) Incident
+## On the Office of Personnel Management (OPM) Incident
 tl;dr: malware, social engineering
 * ["EPIC" fail—how OPM hackers tapped the mother lode of espionage data (ArsTechnica)](http://arstechnica.com/security/2015/06/epic-fail-how-opm-hackers-tapped-the-mother-lode-of-espionage-data/)
 * [FBI, DHS Share Lessons Learned from OPM Hack (OpenDNS)](https://blog.opendns.com/2016/01/26/fbi-dhs-share-opm-security-lessons-learned/)
 * [After OPM Hack, Security-Clearance Requests Will Run Through the Pentagon (Defense One)](http://www.defenseone.com/management/2016/01/after-opm-hack-security-clearance-requests-will-run-through-pentagon/125354/)
 
-##On the Ukraine Power Plant Incident
+## On the Ukraine Power Plant Incident
 tl;dr: denial of service, malware
 * [First known hacker-caused power outage signals troubling escalation (ArsTechnica)](http://arstechnica.com/security/2016/01/first-known-hacker-caused-power-outage-signals-troubling-escalation/)
 * [Everything We Know About Ukraine’s Power Plant Hack (Wired)](http://www.wired.com/2016/01/everything-we-know-about-ukraines-power-plant-hack/)
@@ -66,16 +66,16 @@ tl;dr: denial of service, malware
 * [DHS ICS-CERT Alert (IR-ALERT-H-16-056-01) Cyber-Attack Against Ukrainian Critical Infrastructure](https://ics-cert.us-cert.gov/alerts/IR-ALERT-H-16-056-01)
 * [Lessons From The Ukraine Electric Grid Hack (Dark Reading)](http://www.darkreading.com/vulnerabilities---threats/lessons-from-the-ukraine-electric-grid-hack/d/d-id/1324743?_mc=sm_dr_editor_kellyjacksonhiggins)
 
-##On the Israel Electricity Authority Incident
+## On the Israel Electricity Authority Incident
 tl;dr: social engineering, malware
 * [Israel's electric authority hit by "severe" hack attack (ArsTechnica)](http://arstechnica.com/security/2016/01/israels-electric-grid-hit-by-severe-hack-attack/)
 * [We’re Crying Wolf Over Nonexistent Infrastructure Hackers (Motherboard)](https://motherboard.vice.com/read/were-crying-wolf-over-nonexistent-infrastructure-hackers)
 
-##On China
+## On China
 * [Why China hacks the world (Christian Science Monitor)](http://www.csmonitor.com/World/Asia-Pacific/2016/0131/Why-China-hacks-the-world)
 
-##On Stuxnet
+## On Stuxnet
 * [Stuxnet Malware Analysis Paper (CodeProject) --a technical analysis](http://www.codeproject.com/Articles/246545/Stuxnet-Malware-Analysis-Paper)
 
-##On Zero Days
+## On Zero Days
 * [NSA's Hacker-in-Chief: We Don't Need Zero-Days To Get Inside Your Network (Motherboard)](https://motherboard.vice.com/read/nsas-hacker-in-chief-we-dont-need-zero-days-to-get-inside-your-network-rob-boyce)
