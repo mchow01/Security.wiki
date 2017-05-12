@@ -53,6 +53,7 @@ tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [Hackers Modify Water Treatment Parameters by Accident (Softpedia)](http://news.softpedia.com/news/hackers-modify-water-treatment-parameters-by-accident-502043.shtml)
 * [Top US Undergraduate Computer Science Programs Skip Cybersecurity Classes (DarkReading)](http://www.darkreading.com/vulnerabilities---threats/top-us-undergraduate-computer-science-programs-skip-cybersecurity-classes/d/d-id/1325024)
 * [U.S. government worse than all major industries on cyber security: report (Reuters)](http://www.reuters.com/article/us-usa-cybersecurity-rankings-idUSKCN0XB27K)
+* ['My heart surgery was cancelled' (BBC)](http://www.bbc.com/news/live/39901370)
 
 ## On the Encryption Debate
 * [CSAIL report: Giving government special access to data poses major security risks](https://news.mit.edu/2015/csail-report-government-access-data-major-security-risks-0707)
