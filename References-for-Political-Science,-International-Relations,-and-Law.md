@@ -29,6 +29,9 @@
 * [(Austria) Hotel ransomed by hackers as guests locked in rooms (The Local)](http://www.thelocal.at/20170128/hotel-ransomed-by-hackers-as-guests-locked-in-rooms)
 * [(Washington D.C.) Hackers hit D.C. police closed-circuit camera network, city officials disclose (WaPo)](https://www.washingtonpost.com/local/public-safety/hackers-hit-dc-police-closed-circuit-camera-network-city-officials-disclose/2017/01/27/d285a4a4-e4f5-11e6-ba11-63c4b4fb5a63_story.html)
 
+### On the WannaCry Ransomware Attack on May 12, 2017
+* Fact sheet (https://gist.github.com/rain-1/989428fa5504f378b993ee6efbc0b168)
+
 ## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
 * [US Homeland Security’s $6B Firewall Has More Than a Few Frightening Blind Spots (Defense One)](http://www.defenseone.com/technology/2016/01/us-homeland-securitys-6b-firewall-has-more-few-frightening-blind-spots/125528/)
