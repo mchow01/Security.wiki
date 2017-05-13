@@ -43,6 +43,7 @@
 * [Mass cyberattack strikes computer systems worldwide Live updates (RT)](https://www.rt.com/news/388165-mass-cyberattack-strikes-globally/)
 * [Malware, described in leaked NSA documents, cripples computers worldwide (Washington Post)](https://www.washingtonpost.com/world/hospitals-across-england-report-it-failure-amid-suspected-major-cyber-attack/2017/05/12/84e3dc5e-3723-11e7-b373-418f6849a004_story.html)
 * ['My heart surgery was cancelled' (BBC)](http://www.bbc.com/news/live/39901370)
+* [Player 3 Has Entered the Game: Say Hello to 'WannaCry' (Cisco / Talos)](http://blog.talosintelligence.com/2017/05/wannacry.html)
 
 ## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
