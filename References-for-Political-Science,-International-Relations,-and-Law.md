@@ -44,6 +44,10 @@
 * [Malware, described in leaked NSA documents, cripples computers worldwide (Washington Post)](https://www.washingtonpost.com/world/hospitals-across-england-report-it-failure-amid-suspected-major-cyber-attack/2017/05/12/84e3dc5e-3723-11e7-b373-418f6849a004_story.html)
 * ['My heart surgery was cancelled' (BBC)](http://www.bbc.com/news/live/39901370)
 * [Player 3 Has Entered the Game: Say Hello to 'WannaCry' (Cisco / Talos)](http://blog.talosintelligence.com/2017/05/wannacry.html)
+* [Virulent WCry ransomware worm may have North Korea’s fingerprints on it (Ars Technica)](https://arstechnica.com/security/2017/05/virulent-wcry-ransomware-worm-may-have-north-koreas-fingerprints-on-it/)
+* [Tim Cook’s refusal to help FBI hack iPhone is validated by ‘WannaCry’ ransomware attack (BGR)](https://bgr.com/2017/05/15/wannacry-ransomware-apple-ios-tim-cook/)
+* [China, Addicted to Bootleg Software, Reels From Ransomware Attack (NYT)](https://www.nytimes.com/2017/05/15/business/china-ransomware-wannacry-hacking.html)
+* [The need for urgent collective action to keep people safe online: Lessons from last week’s cyberattack (Microsoft)](https://blogs.microsoft.com/on-the-issues/2017/05/14/need-urgent-collective-action-keep-people-safe-online-lessons-last-weeks-cyberattack/)
 
 ## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
