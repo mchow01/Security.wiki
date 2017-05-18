@@ -49,6 +49,8 @@
 * [China, Addicted to Bootleg Software, Reels From Ransomware Attack (NYT)](https://www.nytimes.com/2017/05/15/business/china-ransomware-wannacry-hacking.html)
 * [The need for urgent collective action to keep people safe online: Lessons from last week’s cyberattack (Microsoft)](https://blogs.microsoft.com/on-the-issues/2017/05/14/need-urgent-collective-action-keep-people-safe-online-lessons-last-weeks-cyberattack/)
 * [WannaCry Ransomware Attack Is a Symptom of a Much Bigger Problem (Veracode)](https://www.veracode.com/blog/security-news/wannacry-ransomware-attack-symptom-bigger-problem)
+* [WanaCrypt0r Ransomworm (BAE System Research)](https://baesystemsai.blogspot.com/2017/05/wanacrypt0r-ransomworm.html)
+  * Discussion on Hacker News: https://news.ycombinator.com/item?id=14366162
 
 ## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
