@@ -51,6 +51,7 @@
 * [WannaCry Ransomware Attack Is a Symptom of a Much Bigger Problem (Veracode)](https://www.veracode.com/blog/security-news/wannacry-ransomware-attack-symptom-bigger-problem)
 * [WanaCrypt0r Ransomworm (BAE System Research)](https://baesystemsai.blogspot.com/2017/05/wanacrypt0r-ransomworm.html)
   * Discussion on Hacker News: https://news.ycombinator.com/item?id=14366162
+* [SMB Exploited: WannaCry Use of "EternalBlue" (FireEye)](https://www.fireeye.com/blog/threat-research/2017/05/smb-exploited-wannacry-use-of-eternalblue.html)
 
 ## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
