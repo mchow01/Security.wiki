@@ -6,6 +6,7 @@
 * "Unexpected ransomware in bagging area" by @gcluley, https://twitter.com/gcluley/status/879721876305661953
 * "#StopPetya We have found local “kill switch” for #Petya: create file "C:\Windows\perfc" by @PTsecurity_UK, https://twitter.com/PTsecurity_UK/status/879779707075665922
 * [Six quick facts to know about today's global ransomware attack (ZDNet)](http://www.zdnet.com/article/six-quick-facts-june-global-ransomware-cyberattack/)
+* [Pnyetya: Yet Another Ransomware Outbreak by the grugq](https://medium.com/@thegrugq/pnyetya-yet-another-ransomware-outbreak-59afd1ee89d4)
 * [‘Petya’ Ransomware Outbreak Goes Global (Krebs on Security)](https://krebsonsecurity.com/2017/06/petya-ransomware-outbreak-goes-global/)
 * [Cyberattack Cripples Ukraine (Atlantic Council)](http://www.atlanticcouncil.org/blogs/new-atlanticist/cyberattack-cripples-ukraine)
 * [Maersk says global IT breakdown caused by cyber attack (Reuters)](http://www.reuters.com/article/us-cyber-attack-maersk-idUSKBN19I1NO)
