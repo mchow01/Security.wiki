@@ -1,4 +1,10 @@
 ### On the Petya Ransomware Attack on June 27, 2017
+* Fact sheet on Petra ransomware: https://gist.github.com/vulnersCom/65fe44d27d29d7a5de4c176baba45759
+* "Petya ransomware successful in spreading because it combines both a client-side attack (CVE-2017-0199) and a network based threat (MS17-010)" by @HackerFantastic, https://twitter.com/hackerfantastic/status/879719012929875968
+* "Anyone know what this is inside of #petya? This is in 027cc450ef5f8c5f653329641ec1fed91f694e0d229928963b30f6b0d7d3a745" by @malwarejake, https://twitter.com/MalwareJake/status/879728987018231808
+* "A tipster sends along this photo taken outside DLA Piper's D.C. office around 10am. #Petya" by @ericgeller, https://twitter.com/ericgeller/status/879738598244835328
+* "Unexpected ransomware in bagging area" by @gcluley, https://twitter.com/gcluley/status/879721876305661953
+* "#StopPetya We have found local “kill switch” for #Petya: create file "C:\Windows\perfc" by @PTsecurity_UK, https://twitter.com/PTsecurity_UK/status/879779707075665922
 * [Maersk says global IT breakdown caused by cyber attack (Reuters)](http://www.reuters.com/article/us-cyber-attack-maersk-idUSKBN19I1NO)
 * [Massive cyberattack hits Europe with widespread ransom demands (Washington Post)](https://www.washingtonpost.com/world/europe/ukraines-government-key-infrastructure-hit-in-massive-cyberattack/2017/06/27/7d22c7dc-5b40-11e7-9fc6-c7ef4bc58d13_story.html)
 * [Global ransomware attack causes turmoil (BBC)](http://www.bbc.com/news/technology-40416611)
