@@ -10,6 +10,7 @@
 * [Massive cyberattack hits Europe with widespread ransom demands (Washington Post)](https://www.washingtonpost.com/world/europe/ukraines-government-key-infrastructure-hit-in-massive-cyberattack/2017/06/27/7d22c7dc-5b40-11e7-9fc6-c7ef4bc58d13_story.html)
 * [Global ransomware attack causes turmoil (BBC)](http://www.bbc.com/news/technology-40416611)
 * [Petya Ransomware Spreading Rapidly Worldwide, Just Like WannaCry (The Hacker News)](https://thehackernews.com/2017/06/petya-ransomware-attack.html)
+* [New Petya Ransomware Attack Prevented by Minerva (Minerva Labs)](https://minerva-labs.com/post/new-petya-ransomware-attack-prevented-by-minerva)
 * [A new ransomware attack is infecting airlines, banks, and utilities across Europe (The Verge)](https://www.theverge.com/2017/6/27/15879480/petrwrap-virus-ukraine-ransomware-attack-europe-wannacry)
 * [Pennsylvania hospital system hit in cyberattack (WHDH)](http://whdh.com/news/the-latest-pennsylvania-hospital-system-hit-in-cyberattack/)
 * [Petya - Enhanced WannaCry? (comae.io)](https://blog.comae.io/byata-enhanced-wannacry-a3ddd6c8dabb)
