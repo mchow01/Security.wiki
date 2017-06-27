@@ -5,6 +5,7 @@
 * "A tipster sends along this photo taken outside DLA Piper's D.C. office around 10am. #Petya" by @ericgeller, https://twitter.com/ericgeller/status/879738598244835328
 * "Unexpected ransomware in bagging area" by @gcluley, https://twitter.com/gcluley/status/879721876305661953
 * "#StopPetya We have found local “kill switch” for #Petya: create file "C:\Windows\perfc" by @PTsecurity_UK, https://twitter.com/PTsecurity_UK/status/879779707075665922
+* [Six quick facts to know about today's global ransomware attack (ZDNet)](http://www.zdnet.com/article/six-quick-facts-june-global-ransomware-cyberattack/)
 * [Maersk says global IT breakdown caused by cyber attack (Reuters)](http://www.reuters.com/article/us-cyber-attack-maersk-idUSKBN19I1NO)
 * [Massive cyberattack hits Europe with widespread ransom demands (Washington Post)](https://www.washingtonpost.com/world/europe/ukraines-government-key-infrastructure-hit-in-massive-cyberattack/2017/06/27/7d22c7dc-5b40-11e7-9fc6-c7ef4bc58d13_story.html)
 * [Global ransomware attack causes turmoil (BBC)](http://www.bbc.com/news/technology-40416611)
