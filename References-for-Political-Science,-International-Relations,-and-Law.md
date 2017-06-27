@@ -1,3 +1,42 @@
+### On the Petya Ransomware Attack on June 27, 2017
+* [Maersk says global IT breakdown caused by cyber attack (Reuters)](http://www.reuters.com/article/us-cyber-attack-maersk-idUSKBN19I1NO)
+* [Massive cyberattack hits Europe with widespread ransom demands (Washington Post)](https://www.washingtonpost.com/world/europe/ukraines-government-key-infrastructure-hit-in-massive-cyberattack/2017/06/27/7d22c7dc-5b40-11e7-9fc6-c7ef4bc58d13_story.html)
+* [Global ransomware attack causes turmoil (BBC)](http://www.bbc.com/news/technology-40416611)
+* [Petya Ransomware Spreading Rapidly Worldwide, Just Like WannaCry (The Hacker News)](https://thehackernews.com/2017/06/petya-ransomware-attack.html)
+* [A new ransomware attack is infecting airlines, banks, and utilities across Europe (The Verge)](https://www.theverge.com/2017/6/27/15879480/petrwrap-virus-ukraine-ransomware-attack-europe-wannacry)
+* [Pennsylvania hospital system hit in cyberattack (WHDH)](http://whdh.com/news/the-latest-pennsylvania-hospital-system-hit-in-cyberattack/)
+* [Petya - Enhanced WannaCry? (comae.io)](https://blog.comae.io/byata-enhanced-wannacry-a3ddd6c8dabb)
+* [Hacker Behind Massive Ransomware Outbreak Can't Get Emails from Victims Who Paid (Motherboard)](https://motherboard.vice.com/en_us/article/new8xw/hacker-behind-massive-ransomware-outbreak-cant-get-emails-from-victims-who-paid)
+* [Cyberattack hits entire Heritage Valley Health System, shuts down computers (WTAE)](http://amp.wtae.com/article/cybersecurity-incident-heritage-valley-health-system/10228015)
+* [Another Massive Ransomware Outbreak Is Going Global Fast (Forbes)](https://www.forbes.com/sites/thomasbrewster/2017/06/27/ransomware-spreads-rapidly-hitting-power-companies-banks-airlines-metro/#398241037abd)
+* [Petya cyberattack hits Europe, disrupting banks, government agencies (USA Today)](https://www.usatoday.com/story/tech/news/2017/06/27/large-cyberattack-hits-europe-disrupts-power-grid-banks/103226268/)
+* [Schroedinger’s Pet(ya) (Securelist)](https://securelist.com/schroedingers-petya/78870/)
+* [Is this Cyber War? Ransomware Attack Hits Banks, Transport, Government in Ukraine (The Security Ledger)](https://securityledger.com/2017/06/is-this-cyber-war-ransomware-attack-hits-banks-transport-government-in-ukraine/)
+
+### On the WannaCry Ransomware Attack on May 12, 2017
+* Fact sheet: https://gist.github.com/rain-1/989428fa5504f378b993ee6efbc0b168
+* WANNACRY RSA keys in PEM format: https://pastebin.com/SNBdGbJh
+* WannaCry/Wcry Ransomware: https://otx.alienvault.com/pulse/5916115b0d3cde73f7669850/
+* [NHS services in England and Scotland hit by global cyber-attack (The Guardian)](https://www.theguardian.com/society/2017/may/12/hospitals-across-england-hit-by-large-scale-cyber-attack)
+  * Discussion on Hacker News: https://news.ycombinator.com/item?id=14324129
+* [Telefonica Tells Employees to Shut Down Computers Amid Massive Ransomware Outbreak (BleepingComputer)](https://www.bleepingcomputer.com/news/security/telefonica-tells-employees-to-shut-down-computers-amid-massive-ransomware-outbreak/)
+* [Leaked NSA Exploit Spreading Ransomware Worldwide (Threatpost)](https://threatpost.com/leaked-nsa-exploit-spreading-ransomware-worldwide/125654/)
+* [An NSA-derived ransomware worm is shutting down computers worldwide (Ars Technica)](https://arstechnica.com/security/2017/05/an-nsa-derived-ransomware-worm-is-shutting-down-computers-worldwide/)
+* [Hackers Hit Dozens of Countries Exploiting Stolen N.S.A. Tool (NYT)](https://mobile.nytimes.com/2017/05/12/world/europe/uk-national-health-service-cyberattack.html)
+  * Discussion on Hacker News: https://news.ycombinator.com/item?id=14326439
+* [Mass cyberattack strikes computer systems worldwide Live updates (RT)](https://www.rt.com/news/388165-mass-cyberattack-strikes-globally/)
+* [Malware, described in leaked NSA documents, cripples computers worldwide (Washington Post)](https://www.washingtonpost.com/world/hospitals-across-england-report-it-failure-amid-suspected-major-cyber-attack/2017/05/12/84e3dc5e-3723-11e7-b373-418f6849a004_story.html)
+* ['My heart surgery was cancelled' (BBC)](http://www.bbc.com/news/live/39901370)
+* [Player 3 Has Entered the Game: Say Hello to 'WannaCry' (Cisco / Talos)](http://blog.talosintelligence.com/2017/05/wannacry.html)
+* [Virulent WCry ransomware worm may have North Korea’s fingerprints on it (Ars Technica)](https://arstechnica.com/security/2017/05/virulent-wcry-ransomware-worm-may-have-north-koreas-fingerprints-on-it/)
+* [Tim Cook’s refusal to help FBI hack iPhone is validated by ‘WannaCry’ ransomware attack (BGR)](https://bgr.com/2017/05/15/wannacry-ransomware-apple-ios-tim-cook/)
+* [China, Addicted to Bootleg Software, Reels From Ransomware Attack (NYT)](https://www.nytimes.com/2017/05/15/business/china-ransomware-wannacry-hacking.html)
+* [The need for urgent collective action to keep people safe online: Lessons from last week’s cyberattack (Microsoft)](https://blogs.microsoft.com/on-the-issues/2017/05/14/need-urgent-collective-action-keep-people-safe-online-lessons-last-weeks-cyberattack/)
+* [WannaCry Ransomware Attack Is a Symptom of a Much Bigger Problem (Veracode)](https://www.veracode.com/blog/security-news/wannacry-ransomware-attack-symptom-bigger-problem)
+* [WanaCrypt0r Ransomworm (BAE System Research)](https://baesystemsai.blogspot.com/2017/05/wanacrypt0r-ransomworm.html)
+  * Discussion on Hacker News: https://news.ycombinator.com/item?id=14366162
+* [SMB Exploited: WannaCry Use of "EternalBlue" (FireEye)](https://www.fireeye.com/blog/threat-research/2017/05/smb-exploited-wannacry-use-of-eternalblue.html)
+
 ## On Russia
 * [GRIZZLY STEPPE – Russian Malicious Cyber Activity (US-CERT)](https://www.us-cert.gov/sites/default/files/publications/JAR_16-20296A_GRIZZLY%20STEPPE-2016-1229.pdf)
 * [Critiques of the DHS/FBI’s GRIZZLY STEPPE Report (Robert M. Lee)](http://www.robertmlee.org/critiques-of-the-dhsfbis-grizzly-steppe-report/)
@@ -28,30 +67,6 @@
 * [(Cockrell Hill, TX) Police Department Loses Years Worth of Evidence in Ransomware Incident (bleepingcomputer.com)](https://www.bleepingcomputer.com/news/security/police-department-loses-years-worth-of-evidence-in-ransomware-incident/)
 * [(Austria) Hotel ransomed by hackers as guests locked in rooms (The Local)](http://www.thelocal.at/20170128/hotel-ransomed-by-hackers-as-guests-locked-in-rooms)
 * [(Washington D.C.) Hackers hit D.C. police closed-circuit camera network, city officials disclose (WaPo)](https://www.washingtonpost.com/local/public-safety/hackers-hit-dc-police-closed-circuit-camera-network-city-officials-disclose/2017/01/27/d285a4a4-e4f5-11e6-ba11-63c4b4fb5a63_story.html)
-
-### On the WannaCry Ransomware Attack on May 12, 2017
-* Fact sheet: https://gist.github.com/rain-1/989428fa5504f378b993ee6efbc0b168
-* WANNACRY RSA keys in PEM format: https://pastebin.com/SNBdGbJh
-* WannaCry/Wcry Ransomware: https://otx.alienvault.com/pulse/5916115b0d3cde73f7669850/
-* [NHS services in England and Scotland hit by global cyber-attack (The Guardian)](https://www.theguardian.com/society/2017/may/12/hospitals-across-england-hit-by-large-scale-cyber-attack)
-  * Discussion on Hacker News: https://news.ycombinator.com/item?id=14324129
-* [Telefonica Tells Employees to Shut Down Computers Amid Massive Ransomware Outbreak (BleepingComputer)](https://www.bleepingcomputer.com/news/security/telefonica-tells-employees-to-shut-down-computers-amid-massive-ransomware-outbreak/)
-* [Leaked NSA Exploit Spreading Ransomware Worldwide (Threatpost)](https://threatpost.com/leaked-nsa-exploit-spreading-ransomware-worldwide/125654/)
-* [An NSA-derived ransomware worm is shutting down computers worldwide (Ars Technica)](https://arstechnica.com/security/2017/05/an-nsa-derived-ransomware-worm-is-shutting-down-computers-worldwide/)
-* [Hackers Hit Dozens of Countries Exploiting Stolen N.S.A. Tool (NYT)](https://mobile.nytimes.com/2017/05/12/world/europe/uk-national-health-service-cyberattack.html)
-  * Discussion on Hacker News: https://news.ycombinator.com/item?id=14326439
-* [Mass cyberattack strikes computer systems worldwide Live updates (RT)](https://www.rt.com/news/388165-mass-cyberattack-strikes-globally/)
-* [Malware, described in leaked NSA documents, cripples computers worldwide (Washington Post)](https://www.washingtonpost.com/world/hospitals-across-england-report-it-failure-amid-suspected-major-cyber-attack/2017/05/12/84e3dc5e-3723-11e7-b373-418f6849a004_story.html)
-* ['My heart surgery was cancelled' (BBC)](http://www.bbc.com/news/live/39901370)
-* [Player 3 Has Entered the Game: Say Hello to 'WannaCry' (Cisco / Talos)](http://blog.talosintelligence.com/2017/05/wannacry.html)
-* [Virulent WCry ransomware worm may have North Korea’s fingerprints on it (Ars Technica)](https://arstechnica.com/security/2017/05/virulent-wcry-ransomware-worm-may-have-north-koreas-fingerprints-on-it/)
-* [Tim Cook’s refusal to help FBI hack iPhone is validated by ‘WannaCry’ ransomware attack (BGR)](https://bgr.com/2017/05/15/wannacry-ransomware-apple-ios-tim-cook/)
-* [China, Addicted to Bootleg Software, Reels From Ransomware Attack (NYT)](https://www.nytimes.com/2017/05/15/business/china-ransomware-wannacry-hacking.html)
-* [The need for urgent collective action to keep people safe online: Lessons from last week’s cyberattack (Microsoft)](https://blogs.microsoft.com/on-the-issues/2017/05/14/need-urgent-collective-action-keep-people-safe-online-lessons-last-weeks-cyberattack/)
-* [WannaCry Ransomware Attack Is a Symptom of a Much Bigger Problem (Veracode)](https://www.veracode.com/blog/security-news/wannacry-ransomware-attack-symptom-bigger-problem)
-* [WanaCrypt0r Ransomworm (BAE System Research)](https://baesystemsai.blogspot.com/2017/05/wanacrypt0r-ransomworm.html)
-  * Discussion on Hacker News: https://news.ycombinator.com/item?id=14366162
-* [SMB Exploited: WannaCry Use of "EternalBlue" (FireEye)](https://www.fireeye.com/blog/threat-research/2017/05/smb-exploited-wannacry-use-of-eternalblue.html)
 
 ## On the Security of U.S. Government Systems
 tl;dr: complexity, dependence an reliance on third-party systems and consulting
