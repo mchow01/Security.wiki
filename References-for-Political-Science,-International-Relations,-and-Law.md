@@ -11,6 +11,7 @@
 * [Cyberattack Cripples Ukraine (Atlantic Council)](http://www.atlanticcouncil.org/blogs/new-atlanticist/cyberattack-cripples-ukraine)
 * [Maersk says global IT breakdown caused by cyber attack (Reuters)](http://www.reuters.com/article/us-cyber-attack-maersk-idUSKBN19I1NO)
 * [Massive cyberattack hits Europe with widespread ransom demands (Washington Post)](https://www.washingtonpost.com/world/europe/ukraines-government-key-infrastructure-hit-in-massive-cyberattack/2017/06/27/7d22c7dc-5b40-11e7-9fc6-c7ef4bc58d13_story.html)
+* [Pharma giant Merck hit in growing ransomware attack (The Hill)](http://thehill.com/policy/cybersecurity/339661-merck-hit-by-rapidly-spreading-ransomware)
 * [Global ransomware attack causes turmoil (BBC)](http://www.bbc.com/news/technology-40416611)
 * [Petya Ransomware Spreading Rapidly Worldwide, Just Like WannaCry (The Hacker News)](https://thehackernews.com/2017/06/petya-ransomware-attack.html)
 * [New Petya Ransomware Attack Prevented by Minerva (Minerva Labs)](https://minerva-labs.com/post/new-petya-ransomware-attack-prevented-by-minerva)
