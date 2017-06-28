@@ -24,6 +24,7 @@
 * [Petya cyberattack hits Europe, disrupting banks, government agencies (USA Today)](https://www.usatoday.com/story/tech/news/2017/06/27/large-cyberattack-hits-europe-disrupts-power-grid-banks/103226268/)
 * [Schroedinger’s Pet(ya) (Securelist)](https://securelist.com/schroedingers-petya/78870/)
 * [Is this Cyber War? Ransomware Attack Hits Banks, Transport, Government in Ukraine (The Security Ledger)](https://securityledger.com/2017/06/is-this-cyber-war-ransomware-attack-hits-banks-transport-government-in-ukraine/)
+* [Ransomware halts production at Cadbury's Tasmanian chocolate factory (ZDNet)](http://www.zdnet.com/article/ransomware-halts-production-at-cadburys-tasmanian-chocolate-factory/)
 
 ### On the WannaCry Ransomware Attack on May 12, 2017
 * Fact sheet: https://gist.github.com/rain-1/989428fa5504f378b993ee6efbc0b168
