@@ -60,7 +60,7 @@
 
 ## On Ransomware --And Who Paid the Ransom
 * ["Not all who pay a ransom successfully recover their compromised data" (Help Net Security)](https://www.helpnetsecurity.com/2018/03/09/ransomware-data-recovery/)
-* ["A new report by the CyberEdge Group found that 55 percent of responding organizations were compromised by ransomware in 2017, down from 61 percent in 2016. Respondents who were victimized by ransomware and who elected to pay the ransoms were asked if they successfully recovered their compromised data. Surprisingly, only half confirmed successful data recovery, while the other half acknowledged complete data loss."](https://www.helpnetsecurity.com/images/posts2018/cyberedge-032018-1.jpg)
+* !["A new report by the CyberEdge Group found that 55 percent of responding organizations were compromised by ransomware in 2017, down from 61 percent in 2016. Respondents who were victimized by ransomware and who elected to pay the ransoms were asked if they successfully recovered their compromised data. Surprisingly, only half confirmed successful data recovery, while the other half acknowledged complete data loss."](https://www.helpnetsecurity.com/images/posts2018/cyberedge-032018-1.jpg)
 * [(Melrose, MA) Melrose Police Pay 1 Bitcoin to Get Rid of Ransomware](https://www.cryptocoinsnews.com/melrose-police-pay-1-bitcoin-to-get-rid-of-ransomware/)
 * [(Tewksbury, MA) Police Pay Off Ransomware Operators, Again (Dark Reading)](http://www.darkreading.com/attacks-breaches/police-pay-off-ransomware-operators-again/d/d-id/1319918)
 * [(Horry County School District in South Carolina) US School Agrees to Pay $8,500 to Get Rid of Ransomware (Softpedia)](http://news.softpedia.com/news/us-school-agrees-to-pay-8-500-to-get-rid-of-ransomware-500684.shtml)
